@@ -1,0 +1,34 @@
+name: Price source probe 3 (spike)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "spike/probe3.py"
+      - ".github/workflows/probe3.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run probe 3
+        run: python spike/probe3.py
+      - name: Commit report to repo
+        if: always()
+        run: |
+          mkdir -p reports/probe3
+          cp spike/out3/report.* reports/probe3/ || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/probe3
+          git commit -m "Update probe 3 report [skip ci]" || exit 0
+          git pull --rebase
+          git push
