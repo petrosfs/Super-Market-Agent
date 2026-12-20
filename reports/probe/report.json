@@ -1,0 +1,190 @@
+{
+  "rewe": {
+    "verdict": "BLOCKED",
+    "results": [
+      {
+        "url": "https://shop.rewe.de/productList?search=milch",
+        "status": 403,
+        "final_url": "https://shop.rewe.de/productList?search=milch",
+        "title": "Nur einen Moment…",
+        "blocked_signs": [],
+        "euro_signs_in_page": 0,
+        "json_with_prices": []
+      },
+      {
+        "url": "https://www.rewe.de/marktsuche/?searchTerm=80331",
+        "status": 403,
+        "final_url": "https://www.rewe.de/marktsuche/?searchTerm=80331",
+        "title": "Nur einen Moment…",
+        "blocked_signs": [],
+        "euro_signs_in_page": 0,
+        "json_with_prices": []
+      }
+    ]
+  },
+  "lidl": {
+    "verdict": "OK: JSON with prices",
+    "results": [
+      {
+        "url": "https://www.lidl.de/q/search?q=milch",
+        "status": 200,
+        "final_url": "https://www.lidl.de/q/search?q=milch",
+        "title": "Suchergebnis auf Lidl.de für: milch",
+        "blocked_signs": [],
+        "euro_signs_in_page": 15,
+        "json_with_prices": [
+          {
+            "url": "https://www.lidl.de/p/api/gridboxes/v2/DE/de?erpNumbers=100408539",
+            "status": 200,
+            "price_field_hits": 15,
+            "bytes": 20814,
+            "snippet": "[{\"gridBox\":{\"advertisementId\":null,\"ageRestriction\":false,\"alcoholicDetails\":null,\"attributesCode\":null,\"hasColors\":true,\"awards\":[],\"brand\":{\"logo\":\"https://www.lidl.de/assets/gcpbf79ffdf385e472b898f12072d9e605c.png\",\"name\":\"SILVERCREST®\",\"url\":\"https://www.lidl.de/c/silvercrest/s10007139\",\"id\":\"SILV\",\"showBrand\":true},\"campaignInfo\":null,\"canonicalPath\":\"/p/silvercrest-milchaufschaeumer-smsp-50"
+          }
+        ]
+      }
+    ]
+  },
+  "aldi_sued": {
+    "verdict": "OK: JSON with prices",
+    "results": [
+      {
+        "url": "https://www.aldi-sued.de/de/suchergebnis.html?search=milch",
+        "status": 200,
+        "final_url": "https://www.aldi-sued.de/",
+        "title": "ALDI SÜD – Gutes für alle | Lebensmittel günstig kaufen",
+        "blocked_signs": [
+          "captcha"
+        ],
+        "euro_signs_in_page": 41,
+        "json_with_prices": [
+          {
+            "url": "https://asl.api.aldi-sued.de/commerce/v3/product-search?currency=EUR&serviceType=walk-in&categoryKey=1588161425467253&limit=12&offset=0&servicePoint=B384",
+            "status": 200,
+            "price_field_hits": 12,
+            "bytes": 31191,
+            "snippet": "{\"meta\":{\"spellingSuggestion\":null,\"pinned\":[],\"keywordRedirect\":null,\"pagination\":{\"offset\":0,\"limit\":12,\"totalCount\":117},\"debug\":null,\"facets\":[{\"name\":\"category-tree\",\"localizedName\":\"Kategorie\",\"docCount\":117,\"activeValue\":[],\"config\":{\"parameterName\":\"categoryTree\",\"type\":\"value\",\"isMultiValue\":true,\"componentName\":\"category-tree\",\"component\":{\"name\":\"categoryTree\",\"valueActive\":null,\"valueI"
+          },
+          {
+            "url": "https://asl.api.aldi-sued.de/commerce/v2/products?servicePoint=B384&serviceType=walk-in&skus=000000000761759001,000000000758173001,000000000746687001,000000000756187001,000000000751623001,000000000748661001,000000000756921007,000000000767087001,000000000000541558,000000000794200006&limit=12",
+            "status": 200,
+            "price_field_hits": 10,
+            "bytes": 15758,
+            "snippet": "{\"meta\":{\"pagination\":{\"offset\":0,\"limit\":12,\"totalCount\":10},\"sort\":null},\"data\":[{\"sku\":\"000000000761759001\",\"name\":\"Charcuterie-Brett mit Deckel, Rechteckige Platte\",\"brandName\":\"CROFTON\",\"urlSlugText\":\"crofton-charcuterie-brett-mit-deckel-rechteckige-platte\",\"urlSlugTextAlternatives\":[],\"ageRestriction\":null,\"alcohol\":null,\"discontinued\":false,\"discontinuedNote\":null,\"notForSale\":true,\"notForS"
+          }
+        ]
+      },
+      {
+        "url": "https://www.aldi-sued.de/",
+        "status": 200,
+        "final_url": "https://www.aldi-sued.de/",
+        "title": "ALDI SÜD – Gutes für alle | Lebensmittel günstig kaufen",
+        "blocked_signs": [
+          "captcha"
+        ],
+        "euro_signs_in_page": 41,
+        "json_with_prices": [
+          {
+            "url": "https://asl.api.aldi-sued.de/commerce/v3/product-search?currency=EUR&serviceType=walk-in&categoryKey=1588161425467253&limit=12&offset=0&servicePoint=B384",
+            "status": 200,
+            "price_field_hits": 12,
+            "bytes": 31191,
+            "snippet": "{\"meta\":{\"spellingSuggestion\":null,\"pinned\":[],\"keywordRedirect\":null,\"pagination\":{\"offset\":0,\"limit\":12,\"totalCount\":117},\"debug\":null,\"facets\":[{\"name\":\"category-tree\",\"localizedName\":\"Kategorie\",\"docCount\":117,\"activeValue\":[],\"config\":{\"parameterName\":\"categoryTree\",\"type\":\"value\",\"isMultiValue\":true,\"componentName\":\"category-tree\",\"component\":{\"name\":\"categoryTree\",\"valueActive\":null,\"valueI"
+          },
+          {
+            "url": "https://asl.api.aldi-sued.de/commerce/v2/products?servicePoint=B384&serviceType=walk-in&skus=000000000761759001,000000000758173001,000000000746687001,000000000756187001,000000000751623001,000000000748661001,000000000756921007,000000000767087001,000000000000541558,000000000794200006&limit=12",
+            "status": 200,
+            "price_field_hits": 10,
+            "bytes": 15758,
+            "snippet": "{\"meta\":{\"pagination\":{\"offset\":0,\"limit\":12,\"totalCount\":10},\"sort\":null},\"data\":[{\"sku\":\"000000000761759001\",\"name\":\"Charcuterie-Brett mit Deckel, Rechteckige Platte\",\"brandName\":\"CROFTON\",\"urlSlugText\":\"crofton-charcuterie-brett-mit-deckel-rechteckige-platte\",\"urlSlugTextAlternatives\":[],\"ageRestriction\":null,\"alcohol\":null,\"discontinued\":false,\"discontinuedNote\":null,\"notForSale\":true,\"notForS"
+          }
+        ]
+      }
+    ]
+  },
+  "penny": {
+    "verdict": "OK: JSON with prices",
+    "results": [
+      {
+        "url": "https://www.penny.de/angebote",
+        "status": 200,
+        "final_url": "https://www.penny.de/angebote",
+        "title": "Angebote & Prospekt der Woche | PENNY.de",
+        "blocked_signs": [],
+        "euro_signs_in_page": 36,
+        "json_with_prices": [
+          {
+            "url": "https://www.penny.de/.rest/offers/by-category/2026-52/top-angebote",
+            "status": 200,
+            "price_field_hits": 20,
+            "bytes": 19186,
+            "snippet": "{\"offerTiles\":[{\"title\":\"JACOBS Krönung*\",\"type\":\"food\",\"quantity\":\"je 500 g\",\"lowestPrice30Days\":null,\"bargainPrice\":false,\"maxFactor\":null,\"actionMarker\":null,\"price\":\"4.99\",\"listPrice\":\"10.49\",\"crossOutPrice\":null,\"advantage\":\"52%\",\"basePrice\":\"(1 kg = 9.98)\",\"benefitPrice\":\"4.49²\",\"benefitValue\":\"57%¹\",\"benefitGroundPrice\":\"(1 kg = 8.98)\",\"imageRendition\":{\"tileXs\":\"https://cdn.penny.de/dam/jc"
+          },
+          {
+            "url": "https://www.penny.de/.rest/offers/by-category/2026-52/obst-und-gemuese",
+            "status": 200,
+            "price_field_hits": 20,
+            "bytes": 20607,
+            "snippet": "{\"offerTiles\":[{\"title\":\"Avocado angereift*\",\"type\":\"food\",\"quantity\":\"je Stück\",\"lowestPrice30Days\":null,\"bargainPrice\":false,\"maxFactor\":null,\"actionMarker\":null,\"price\":\"0.79\",\"listPrice\":null,\"crossOutPrice\":null,\"advantage\":null,\"basePrice\":null,\"benefitPrice\":\"0.69²\",\"benefitValue\":null,\"benefitGroundPrice\":null,\"imageRendition\":{\"tileXs\":\"https://cdn.penny.de/dam/jcr:812c8cfb-44f3-4ed7-87c1"
+          }
+        ]
+      }
+    ]
+  },
+  "edeka": {
+    "verdict": "BLOCKED",
+    "results": [
+      {
+        "url": "https://www.edeka.de/eh/angebote.jsp",
+        "status": 403,
+        "final_url": "https://www.edeka.de/eh/angebote.jsp",
+        "title": "Access Denied",
+        "blocked_signs": [
+          "access denied"
+        ],
+        "euro_signs_in_page": 0,
+        "json_with_prices": []
+      },
+      {
+        "url": "https://www.edeka.de/",
+        "status": 403,
+        "final_url": "https://www.edeka.de/",
+        "title": "Access Denied",
+        "blocked_signs": [
+          "access denied"
+        ],
+        "euro_signs_in_page": 0,
+        "json_with_prices": []
+      }
+    ]
+  },
+  "kaufland": {
+    "verdict": "UNCLEAR",
+    "results": [
+      {
+        "url": "https://filiale.kaufland.de/angebote/uebersicht.html",
+        "status": 200,
+        "final_url": "https://filiale.kaufland.de/angebote/uebersicht.html?kloffer-category=0001_TopArticle",
+        "title": "📢 Aktuelle Angebote im Überblick | Kaufland",
+        "blocked_signs": [],
+        "euro_signs_in_page": 0,
+        "json_with_prices": []
+      }
+    ]
+  },
+  "netto": {
+    "verdict": "BLOCKED",
+    "results": [
+      {
+        "url": "https://www.netto-online.de/search?q=milch",
+        "status": 403,
+        "final_url": "https://www.netto-online.de/search?q=milch",
+        "title": "Access Denied",
+        "blocked_signs": [
+          "access denied"
+        ],
+        "euro_signs_in_page": 0,
+        "json_with_prices": []
+      }
+    ]
+  }
+}
