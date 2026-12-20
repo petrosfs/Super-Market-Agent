@@ -1,0 +1,38 @@
+name: Price source probe 2 (spike)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "spike/probe2.py"
+      - ".github/workflows/probe2.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Run probe 2
+        run: python spike/probe2.py
+      - name: Commit report to repo
+        if: always()
+        run: |
+          mkdir -p reports/probe2
+          cp spike/out2/report.* reports/probe2/ || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/probe2
+          git commit -m "Update probe 2 report [skip ci]" || exit 0
+          git pull --rebase
+          git push
