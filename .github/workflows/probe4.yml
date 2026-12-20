@@ -1,0 +1,48 @@
+name: Munich stores probe 4 (spike)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "spike/probe4.py"
+      - ".github/workflows/probe4.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Oberbayern OSM extract and filter Munich supermarkets
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+          mkdir -p /tmp/osm && cd /tmp/osm
+          curl -sSfL -A "SuperMarketAgent/0.1 (+https://github.com/petrosfs/Super-Market-Agent)" \
+            -o oberbayern.osm.pbf https://download.geofabrik.de/europe/germany/bayern/oberbayern-latest.osm.pbf
+          ls -lh oberbayern.osm.pbf
+          # Munich bounding box (lon_min,lat_min,lon_max,lat_max)
+          osmium extract -b 11.36,48.06,11.73,48.25 oberbayern.osm.pbf -o munich.osm.pbf --overwrite
+          osmium tags-filter munich.osm.pbf nwr/shop=supermarket -o supermarkets.osm.pbf --overwrite
+          osmium export supermarkets.osm.pbf -f geojsonseq -o supermarkets.geojsonseq --overwrite \
+            --add-unique-id=type_id --geometry-types=point,polygon
+          wc -l supermarkets.geojsonseq
+      - name: Run probe 4
+        run: python spike/probe4.py
+      - name: Commit report to repo
+        if: always()
+        run: |
+          mkdir -p reports/probe4
+          cp spike/out4/* reports/probe4/ || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/probe4
+          git commit -m "Update probe 4 report [skip ci]" || exit 0
+          git pull --rebase
+          git push
