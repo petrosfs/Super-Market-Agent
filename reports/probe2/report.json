@@ -1,0 +1,505 @@
+{
+  "location": {
+    "error": "HTTPError: HTTP Error 502: Bad Gateway"
+  },
+  "lidl_food": {
+    "url": "https://www.lidl.de/q/search?q=vollmilch",
+    "status": 200,
+    "final_url": "https://www.lidl.de/q/search?q=vollmilch",
+    "title": "Suchergebnis auf Lidl.de für: vollmilch",
+    "euro_lines": [
+      "Nur für kurze Zeit! Spare 5.95€ Versand mit Lidl Plus ab 49€³²ᵃ",
+      "7 Lidl Newsletter: Jeder Erstanmelder ohne Lidl Plus Konto kann den Gutschein über die Versandkostenpauschale von 5.95 € einmalig für eine Online-Bestellung auf",
+      "18 Ratenzahlung: Achtung! Kreditaufnahme kostet Geld. Lidl Ratenzahlung: Verfügbar für Barzahlungspreise ab 60 € bis zu 5.000 € bei Laufzeiten von 3, 6, 9, 12, ",
+      "32a Lidl Plus Versandkostenfrei-Coupon: Der 5.95 € Versandkostenfrei-Coupon gilt nur für Lidl Plus Nutzer bei Bestellung unter lidl.de bis 27.02.2027. Coupon ak",
+      "58 10€ Coupon mit Wero: Aktionszeitraum 09.12. – 28.02.2027. Einkauf und Bezahlung mit Wero im Aktionszeitraum auf lidl.de erforderlich (ausgenommen Lidl Fotos,"
+    ],
+    "mentions": {
+      "milbona": 0,
+      "rewe": 0,
+      "edeka": 0,
+      "pasing": 0,
+      "münchen": 0,
+      "81245": 0,
+      "81241": 0
+    },
+    "json": [
+      {
+        "url": "https://www.lidl.de/sr.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 220,
+        "snippet": "{\n  \"prefetch\": [\n    {\n      \"where\": {\n        \"and\": [\n          { \"href_matches\": \"/*\" },\n          { \"not\": { \"href_matches\": [\"/otc/*\", \"/mla/*\"] } }\n        ]\n      },\n      \"eagerness\": \"conservative\"\n    }\n  ]\n}"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/consent/69e68ef1-031c-48f1-a21c-3f4ae72b4a47/69e68ef1-031c-48f1-a21c-3f4ae72b4a47.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 4976,
+        "snippet": "{\"CookieSPAEnabled\":false,\"CookieSameSiteNoneEnabled\":false,\"CookieV2CSPEnabled\":false,\"MultiVariantTestingEnabled\":false,\"UseV2\":true,\"MobileSDK\":false,\"SkipGeolocation\":false,\"ScriptType\":\"PRODUCTION\",\"Version\":\"202604.2.0\",\"OptanonDataJSON\":\"69e68ef1-031c-48f1-a21c-3f4ae72b4a47\",\"GeolocationUrl\":\"https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location\",\"BulkDomainCheckUrl\":\"https://cookies-data.onetrust.io/bannersdk/v1/domaingroupcheck\",\"RuleSet\":[{\"Id\":\"019dd3b7-7d8f-70d1-830a-19b3b7589f57\",\"Name\":\"Global\",\"Countries\":[\"pr\",\"ps\",\"pw\",\"py\",\"qa\",\"ad\",\"ae\",\"af\",\"ag\",\"ai\",\"al\",\"am\",\""
+      },
+      {
+        "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 65,
+        "snippet": "{\"country\":\"US\",\"state\":\"IA\",\"stateName\":\"Iowa\",\"continent\":\"NA\"}"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/vendorlist/iab2V2Data.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 726000,
+        "snippet": "{\"standardTexts\":{\"features\":\"These means of processing can be used solely in pursuit of one or several purposes for which you are given a choice in this notice.\"},\"features\":{\"1\":{\"illustrations\":[\"You used your loyalty card when purchasing sunglasses at a local boutique. If you later browse content relating to summer travel, this information may be combined with your previous purchase recorded by the boutique’s loyalty program to present you with ads for swimsuits or other beach accessories.\"],\"name\":\"Match and combine data from other data sources\",\"description\":\"Information about your activ"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/consent/69e68ef1-031c-48f1-a21c-3f4ae72b4a47/019dd3b7-7d8f-70d1-830a-19b3b7589f57/de-de.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 574738,
+        "snippet": "{\"DomainData\":{\"pclifeSpanYr\":\"Jahr\",\"pclifeSpanYrs\":\"Jahre\",\"pclifeSpanSecs\":\"Einige Sekunden\",\"pclifeSpanWk\":\"Woche\",\"pclifeSpanWks\":\"Wochen\",\"pccontinueWithoutAcceptText\":\"Fortfahren ohne Akzeptieren\",\"pccloseButtonType\":\"Icon\",\"MainText\":\"Einwilligungsumfang festlegen\",\"MainInfoText\":\"Sie können Ihre Zustimmung zu den Verarbeitungen einzeln nach den unten aufgeführten Zwecken, Partnern und Funktionen erteilen. Wenn Sie die jeweilige Schaltfläche aufklappen, finden Sie detaillierte Informationen zu den jeweils umfassten Techniken und Datenverarbeitungen. Zu der Rubrik „Werbung und Erfolgsme"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/scripttemplates/202604.2.0/assets/v2/otPcCenter.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 68019,
+        "snippet": "\n        {\n            \"name\": \"otPcCenter\",\n            \"html\": \"PGRpdiBpZD0ib25ldHJ1c3QtcGMtc2RrIiBjbGFzcz0ib3RQY0NlbnRlciBvdC1oaWRlIG90LWZhZGUtaW4iPjxkaXYgcm9sZT0iZGlhbG9nIiBhcmlhLW1vZGFsPSJ0cnVlIj48IS0tIENsb3NlIEJ1dHRvbiAtLT48ZGl2IGNsYXNzPSJvdC1wYy1oZWFkZXIiPjwhLS0gTG9nbyBUYWcgLS0+PGRpdiBjbGFzcz0ib3QtcGMtbG9nbyI+PC9kaXY+PGJ1dHRvbiBpZD0iY2xvc2UtcGMtYnRuLWhhbmRsZXIiIGNsYXNzPSJvdC1jbG9zZS1pY29uIiBhcmlhLWxhYmVsPSJDbG9zZSI+PC9idXR0b24+PC9kaXY+PCEtLSBDbG9zZSBCdXR0b24gLS0+PGRpdiBpZD0ib3QtcGMtY29udGVudCIgY2xhc3M9Im90LXBjLXNjcm9sbGJhciI+PGgyIGlkPSJvdC1wYy10aXRsZSI+WW91ciBQcml2YWN5PC9oMj48ZGl2IGlkPS"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/consent/69e68ef1-031c-48f1-a21c-3f4ae72b4a47/019dd3b7-7d8f-70d1-830a-19b3b7589f57/bLayout-de-de.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 18574,
+        "snippet": "{\"html\":\"<div id=\\\"onetrust-banner-sdk\\\" class=\\\"otCenterRounded ot-iab-2 default\\\" tabindex=\\\"0\\\"><div class=\\\"ot-sdk-container\\\" role=\\\"dialog\\\" aria-modal=\\\"true\\\" aria-label=\\\"Bevor es weitergeht: Zur Verarbeitung Ihrer Daten\\\"><div class=\\\"ot-sdk-row\\\"><div id=\\\"onetrust-group-container\\\" class=\\\"ot-sdk-twelve ot-sdk-columns\\\"><div id=\\\"onetrust-policy\\\"><div class=\\\"banner-header\\\"><div class=\\\"banner_logo\\\"></div></div><h2 id=\\\"onetrust-policy-title\\\">Bevor es weitergeht: Zur Verarbeitung Ihrer Daten</h2><div id=\\\"onetrust-policy-text\\\"><p>Wir als <a href=\\\"https://www.lidl.de/c/datensc"
+      },
+      {
+        "url": "https://www.lidl.de/s/translation/de-DE.json?_=1797775834055",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 19786,
+        "snippet": "{\n  \"detailPage.head.metaDescription.Text1\": \"Deine Filiale in\",\n  \"detailPage.head.metaDescription.Text2\": \"Zeige die Öffnungszeiten und Sonderverkäufe in dieser Filiale.\",\n  \"detailPage.head.metaDescription.Text3\": \"Die beste Qualität zum niedrigen Preis. Dein Discounter für Obst und Gemüse.\",\n  \"detailPage.head.metaTitle.prefix\": \"Filiale\",\n  \"detailPage.head.metaTitle.suffix\": \"in\",\n  \"googleMap.consentDialog.a11yHint\": \"Opens external link in new tab\",\n  \"googleMap.consentDialog.acceptLabel\": \"Accept\",\n  \"googleMap.consentDialog.closeButtonA11yLabel\": \"Close Google Maps consent dialog\",\n "
+      },
+      {
+        "url": "https://www.lidl.de/n/api/asset-dts?asset=/static/assets/dt_2645_Insider_footer-banner-2545545.jpg",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 24,
+        "snippet": "[\"08b-Lidl-Gewinnspiel\"]"
+      },
+      {
+        "url": "https://www.lidl.de/q/ab863e6e/de_DE/messages.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 3681,
+        "snippet": "{\"de_DE\":{\"storefront-next\":{\"Newsletter\":{\"formURL\":\"https://form.lidl.de/form/provide/7860/?lang=de-DE&fc_Origin=SubForm-Search-DE\"},\"NoGoodSearchResult\":{\"bulletPointFour\":\"Reduziere die Anzahl der eingegebenen Begriffe\",\"bulletPointOne\":\"Prüfe deine Schreibweise\",\"bulletPointThree\":\"Probiere es mit einem allgemeinen Suchbegriff\",\"bulletPointTwo\":\"Versuche es mit einem ähnlichen Suchbegriff\",\"categorySubtitle\":\"Bitte wähle eine andere Kategorie oder schaue dir unsere Produktvorschläge an.\",\"categoryTitle\":\"Deine ausgewählte Kategorie konnte leider nicht gefunden werden.\",\"headline\":\"Entdeck"
+      },
+      {
+        "url": "https://www.lidl.de/n/disclaimer-text/08b-Lidl-Gewinnspiel?locale=de-DE",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 1281,
+        "snippet": "{\"catalog\":\"de\",\"id\":\"08b-Lidl-Gewinnspiel\",\"text\":\"<p><sup>8b</sup> <strong>Gewinnspiel Weihnachtsgewinnspiel: Aktionszeitraum 02.11. bis 26.12.2026.</strong> Gewinne 1 BMW X3 20 xDrive in der Farbe Dune Grey metallic (Abholung erforderlich). Teilnahme ab 18, Wohnsitz in Deutschland. Für Teilnahme im Aktionszeitraum auf <a href=\\\"https://www.lidl.de/weihnachtsgewinnspiel\\\" rel=\\\"noopener noreferrer nofollow\\\">www.lidl.de/weihnachtsgewinnspiel</a> E-Mail-Adresse angeben und u.a. in den Erhalt personalisierter Werbung mittels Newsletter und anderer elektronischer Kanäle (z.B. SMS, WhatsApp, Pus"
+      },
+      {
+        "url": "https://www.lidl.de/n/disclaimer-text/Alcohol?locale=de-DE",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 106,
+        "snippet": "{\"catalog\":\"de\",\"id\":\"Alcohol\",\"text\":\"<p>* Keine Abgabe von Alkohol an Jugendliche unter 18 Jahren.</p>\"}"
+      }
+    ]
+  },
+  "marktguru_search": {
+    "url": "https://www.marktguru.de/search/milch",
+    "status": 200,
+    "final_url": "https://www.marktguru.de/search/milch",
+    "title": "marktguru.de - Prospekte, Angebote & Cashback",
+    "euro_lines": [
+      "€ 0,88",
+      "€ 0,88 / l - 1,5 oder 3,5 % Fett je 1-l-Packg.",
+      "€ 0,99",
+      "€ 0,99 / l - 1,5/3,5% Fett, je 1-l-Pckg.",
+      "€ 2,49",
+      "€ 9,96 / kg - Premium Original Bergkäse oder Premium Heujuwel, aus Heumilch, 50% Fett i. Tr., gekühlt je 250-g-Stü...",
+      "€ 0,99",
+      "€ 9,90 / kg - österr. Schnittkase aus Heumilch, 5 Monate gereift, kräftig-würzig, 50% Fett i. Tr. je 100 g",
+      "€ 7,99",
+      "€ 0,80 / l - HINWEIS: NUR FÜR GROSSHÄNDLER ab 8 10-l Bag-in-Box 3,5% Fettgehalt 10-l-Bag-in-Box ab 4 10-l Bag-in...",
+      "€ 0,79",
+      "€ 1,98 / l - HINWEIS: MIT APP 0.10 € REWE BONUS versch. Sorten, je 400-ml-Fl. zzgl. 0.25 Pfand",
+      "€ 1,15",
+      "€ 1,15 / l - BIOLAND 1,5 % Fett. Je 1 l",
+      "€ 8,00",
+      "€ 0,67 / l - 1,5 % Fett. Je 12 x 1 l",
+      "€ 9,00",
+      "€ 0,75 / l - 3,5 % Fett. Je 12x 1 l Entspricht -.75/Stk.",
+      "€ 0,88",
+      "€ 3,52 / kg - 250 g gekühlt",
+      "€ 0,99",
+      "€ 0,99 / l - 3,8% Fett, je 1 l",
+      "€ 0,79",
+      "€ 1,98 / l - HINWEIS: MIT PENNY APP 0.69 € Versch. Sorten, zzgl. 0.25 Pfand, je 400 ml",
+      "€ 0,79"
+    ],
+    "mentions": {
+      "milbona": 3,
+      "rewe": 4,
+      "edeka": 0,
+      "pasing": 0,
+      "münchen": 0,
+      "81245": 0,
+      "81241": 0
+    },
+    "json": [
+      {
+        "url": "https://api.marktguru.de/api/v1/offers/search?as=web&limit=24&offset=0&q=milch&zipCode=39104",
+        "status": 200,
+        "price_field_hits": 24,
+        "bytes": 50927,
+        "snippet": "{\"filters\":{\"retailers\":[{\"id\":126679,\"name\":\"Lidl\",\"resultsCount\":56},{\"id\":126654,\"name\":\"Kaufland\",\"resultsCount\":52},{\"id\":126802,\"name\":\"REWE\",\"resultsCount\":34},{\"id\":126702,\"name\":\"METRO\",\"resultsCount\":29},{\"id\":126765,\"name\":\"PENNY\",\"resultsCount\":26},{\"id\":127139,\"name\":\"ALDI NORD\",\"resultsCount\":26},{\"id\":126735,\"name\":\"Netto Marken-Discount\",\"resultsCount\":20},{\"id\":141490,\"name\":\"EDEKA Foodservice\",\"resultsCount\":18},{\"id\":126876,\"name\":\"Thomas Philipps\",\"resultsCount\":1}],\"brands\":[{\"id\":118369,\"name\":\"Milram\",\"resultsCount\":14},{\"id\":118332,\"name\":\"Milbona\",\"resultsCount\":11},{\""
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/offers?as=mobile&limit=8&zipCode=39104",
+        "status": 200,
+        "price_field_hits": 8,
+        "bytes": 17543,
+        "snippet": "{\"totalResults\":4655,\"skippedResults\":0,\"results\":[{\"id\":26285178,\"description\":\"oder Radler (+ 3.10 Pfand) je Ka. 20 x 0,5-I-FI.\",\"volume\":0.5,\"quantity\":20.00,\"isMultiProduct\":true,\"price\":10.99,\"oldPrice\":null,\"referencePrice\":1.10,\"requiresLoyalityMembership\":false,\"leafletFlightId\":306643,\"validityDates\":[{\"from\":\"2026-12-20T23:00:00Z\",\"to\":\"2026-12-24T13:00:59Z\"}],\"externalId\":null,\"externalTrackingUrls\":[\"https://ad.doubleclick.net/ddm/trackimp/N1106503.2671411MARKGURUDE/B26240841.309225179;dc_pre=CIaFzIm8jI0DFZ2L_Qcd5l8Plg;dc_trk_aid=502197466;dc_trk_cid=154816736;ord={{mg-timestamp}};"
+      },
+      {
+        "url": "https://www.marktguru.de/api/maintenance-mode",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 2,
+        "snippet": "{}"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/configurations/web",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 1293,
+        "snippet": "{\"mediaHostAddress\":\"cdn.marktguru.de\",\"apiVersion\":1,\"apiMinorVersion\":103,\"currency\":\"EUR\",\"defaultLanguage\":\"de\",\"supportedLanguages\":[\"de\",\"en\",\"ru\"],\"defaultTimeZone\":\"Central European Standard Time\",\"defaultPagingLimit\":32,\"maximumPagingLimit\":512,\"pushNotificationQuestionTimespanDays\":2,\"pushNotificationQuestionTimespanSeconds\":60,\"ratingQuestionTimespanSeconds\":420,\"maximumFavouriteItems\":200,\"maximumReminderListItems\":250,\"maximumSearchSubscriptionItems\":200,\"detailedUserTracking\":100,\"publicTracking\":false,\"noBrandName\":\"thisisnobrand123\",\"topLeafletsOnHomeScreen\":24,\"topStackedLeafl"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/configurations/web",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 1293,
+        "snippet": "{\"mediaHostAddress\":\"cdn.marktguru.de\",\"apiVersion\":1,\"apiMinorVersion\":103,\"currency\":\"EUR\",\"defaultLanguage\":\"de\",\"supportedLanguages\":[\"de\",\"en\",\"ru\"],\"defaultTimeZone\":\"Central European Standard Time\",\"defaultPagingLimit\":32,\"maximumPagingLimit\":512,\"pushNotificationQuestionTimespanDays\":2,\"pushNotificationQuestionTimespanSeconds\":60,\"ratingQuestionTimespanSeconds\":420,\"maximumFavouriteItems\":200,\"maximumReminderListItems\":250,\"maximumSearchSubscriptionItems\":200,\"detailedUserTracking\":100,\"publicTracking\":false,\"noBrandName\":\"thisisnobrand123\",\"topLeafletsOnHomeScreen\":24,\"topStackedLeafl"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/leafletflights?as=mobile&limit=8&zipCode=39104",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 4776,
+        "snippet": "{\"totalResults\":76,\"skippedResults\":0,\"results\":[{\"id\":306643,\"advertiser\":{\"majorPlayer\":true,\"id\":\"retailers/126654\",\"name\":\"Kaufland\"},\"industry\":{\"id\":1009,\"name\":\"Supermarkt\"},\"mainLeafletId\":6916093,\"mainLeafletPageIndex\":0,\"mainLeafletImages\":{\"count\":1,\"isCdnSuccessfullyPurged\":null,\"metadata\":[{\"aspectRatio\":0.6071968551557303,\"width\":1.0,\"height\":1.6469123505976095}]},\"validFrom\":\"2026-12-20T23:00:00Z\",\"validTo\":\"2026-12-24T13:00:59Z\",\"leafletFlightStackingBehavior\":\"stacked\",\"highlightText\":null,\"trackFlightImpression\":true,\"pageCount\":120,\"offerCount\":636,\"campaignCount\":0,\"promoti"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/configurations/web",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 1293,
+        "snippet": "{\"mediaHostAddress\":\"cdn.marktguru.de\",\"apiVersion\":1,\"apiMinorVersion\":103,\"currency\":\"EUR\",\"defaultLanguage\":\"de\",\"supportedLanguages\":[\"de\",\"en\",\"ru\"],\"defaultTimeZone\":\"Central European Standard Time\",\"defaultPagingLimit\":32,\"maximumPagingLimit\":512,\"pushNotificationQuestionTimespanDays\":2,\"pushNotificationQuestionTimespanSeconds\":60,\"ratingQuestionTimespanSeconds\":420,\"maximumFavouriteItems\":200,\"maximumReminderListItems\":250,\"maximumSearchSubscriptionItems\":200,\"detailedUserTracking\":100,\"publicTracking\":false,\"noBrandName\":\"thisisnobrand123\",\"topLeafletsOnHomeScreen\":24,\"topStackedLeafl"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/configurations/web",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 1293,
+        "snippet": "{\"mediaHostAddress\":\"cdn.marktguru.de\",\"apiVersion\":1,\"apiMinorVersion\":103,\"currency\":\"EUR\",\"defaultLanguage\":\"de\",\"supportedLanguages\":[\"de\",\"en\",\"ru\"],\"defaultTimeZone\":\"Central European Standard Time\",\"defaultPagingLimit\":32,\"maximumPagingLimit\":512,\"pushNotificationQuestionTimespanDays\":2,\"pushNotificationQuestionTimespanSeconds\":60,\"ratingQuestionTimespanSeconds\":420,\"maximumFavouriteItems\":200,\"maximumReminderListItems\":250,\"maximumSearchSubscriptionItems\":200,\"detailedUserTracking\":100,\"publicTracking\":false,\"noBrandName\":\"thisisnobrand123\",\"topLeafletsOnHomeScreen\":24,\"topStackedLeafl"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/categories/aggregate?as=mobile&index=offer&limit=9&zipCode=39104",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 598,
+        "snippet": "{\"totalResults\":606,\"skippedResults\":0,\"results\":[{\"displayName\":\"Elektronik\",\"id\":12,\"name\":\"elektronik\"},{\"displayName\":\"Drogerie\",\"id\":10,\"name\":\"drogerie\"},{\"displayName\":\"Spielwaren\",\"id\":5,\"name\":\"spielwaren\"},{\"displayName\":\"Spirituosen\",\"id\":364,\"name\":\"spirituosen\"},{\"displayName\":\"Weine\",\"id\":363,\"name\":\"wein-weinmischgetraenke\"},{\"displayName\":\"Baby & Kind\",\"id\":136,\"name\":\"baby-kind\"},{\"displayName\":\"Obst & Gemüse\",\"id\":101,\"name\":\"obst-gemuese\"},{\"displayName\":\"Essensgutscheine\",\"id\":64,\"name\":\"essensgutscheine\"},{\"displayName\":\"Pflanzenbedarf\",\"id\":53,\"name\":\"pflanzenbedarf\"}]}"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/configurations/web",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 1293,
+        "snippet": "{\"mediaHostAddress\":\"cdn.marktguru.de\",\"apiVersion\":1,\"apiMinorVersion\":103,\"currency\":\"EUR\",\"defaultLanguage\":\"de\",\"supportedLanguages\":[\"de\",\"en\",\"ru\"],\"defaultTimeZone\":\"Central European Standard Time\",\"defaultPagingLimit\":32,\"maximumPagingLimit\":512,\"pushNotificationQuestionTimespanDays\":2,\"pushNotificationQuestionTimespanSeconds\":60,\"ratingQuestionTimespanSeconds\":420,\"maximumFavouriteItems\":200,\"maximumReminderListItems\":250,\"maximumSearchSubscriptionItems\":200,\"detailedUserTracking\":100,\"publicTracking\":false,\"noBrandName\":\"thisisnobrand123\",\"topLeafletsOnHomeScreen\":24,\"topStackedLeafl"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/cashbacks?as=mobile&limit=8&zipCode=39104",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 2971,
+        "snippet": "{\"totalResults\":8,\"skippedResults\":0,\"results\":[{\"id\":7118,\"name\":\"Dein Einkauf\",\"type\":\"absolute\",\"cashbackValue\":0.0500,\"isLoyaltyCampaign\":false,\"quantityBuy\":null,\"quantityGet\":null,\"images\":{\"count\":2,\"isCdnSuccessfullyPurged\":null,\"metadata\":[{\"aspectRatio\":1.7777777777777777,\"width\":1.0,\"height\":0.5625},{\"aspectRatio\":1.7777777777777777,\"width\":1.0,\"height\":0.5625}]},\"externalTrackings\":[]},{\"id\":7078,\"name\":\"Vöslauer Flavours Ohne Kohlensäure\",\"type\":\"quantity\",\"cashbackValue\":100.0000,\"isLoyaltyCampaign\":false,\"quantityBuy\":1,\"quantityGet\":1,\"images\":{\"count\":2,\"isCdnSuccessfullyPurge"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/configurations/web",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 1293,
+        "snippet": "{\"mediaHostAddress\":\"cdn.marktguru.de\",\"apiVersion\":1,\"apiMinorVersion\":103,\"currency\":\"EUR\",\"defaultLanguage\":\"de\",\"supportedLanguages\":[\"de\",\"en\",\"ru\"],\"defaultTimeZone\":\"Central European Standard Time\",\"defaultPagingLimit\":32,\"maximumPagingLimit\":512,\"pushNotificationQuestionTimespanDays\":2,\"pushNotificationQuestionTimespanSeconds\":60,\"ratingQuestionTimespanSeconds\":420,\"maximumFavouriteItems\":200,\"maximumReminderListItems\":250,\"maximumSearchSubscriptionItems\":200,\"detailedUserTracking\":100,\"publicTracking\":false,\"noBrandName\":\"thisisnobrand123\",\"topLeafletsOnHomeScreen\":24,\"topStackedLeafl"
+      }
+    ]
+  },
+  "marktguru_rewe": {
+    "url": "https://www.marktguru.de/rl/rewe/muenchen",
+    "status": 200,
+    "final_url": "https://www.marktguru.de/rl/rewe/muenchen",
+    "title": "Alle REWE Angebote in München ᐅ Dezember 2026",
+    "euro_lines": [],
+    "mentions": {
+      "milbona": 0,
+      "rewe": 11,
+      "edeka": 1,
+      "pasing": 0,
+      "münchen": 20,
+      "81245": 0,
+      "81241": 0
+    },
+    "json": [
+      {
+        "url": "https://www.marktguru.de/api/maintenance-mode",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 2,
+        "snippet": "{}"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/configurations/web",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 1293,
+        "snippet": "{\"mediaHostAddress\":\"cdn.marktguru.de\",\"apiVersion\":1,\"apiMinorVersion\":103,\"currency\":\"EUR\",\"defaultLanguage\":\"de\",\"supportedLanguages\":[\"de\",\"en\",\"ru\"],\"defaultTimeZone\":\"Central European Standard Time\",\"defaultPagingLimit\":32,\"maximumPagingLimit\":512,\"pushNotificationQuestionTimespanDays\":2,\"pushNotificationQuestionTimespanSeconds\":60,\"ratingQuestionTimespanSeconds\":420,\"maximumFavouriteItems\":200,\"maximumReminderListItems\":250,\"maximumSearchSubscriptionItems\":200,\"detailedUserTracking\":100,\"publicTracking\":false,\"noBrandName\":\"thisisnobrand123\",\"topLeafletsOnHomeScreen\":24,\"topStackedLeafl"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/advertisementcollections?as=mobiledetailed&limit=20&type=teaser&zipCode=80331",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 18498,
+        "snippet": "{\"totalResults\":17,\"skippedResults\":0,\"results\":[{\"id\":8562,\"name\":\"LottoBayern-Los-Adventskalender-Online 2026\",\"title\":null,\"description\":\"paid\",\"type\":\"teaser\",\"command\":{\"linkType\":\"internal\",\"url\":\"https://ad3.adfarm1.adition.com/redi?sid=4348487&kid=9174476&bid=27071331&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_39}\",\"type\":\"link\"},\"validFrom\":\"2026-11-30T23:00:00Z\",\"validTo\":\"2026-12-24T22:59:59Z\",\"advertisers\":[{\"id\":142940,\"name\":\"Lotto Bayern\",\"industryId\":1028}],\"images\":{\"count\":2,\"isCdnSuccessfullyPurged\":null,\"metadata\":[{\"aspectRatio\":1.7777777777777777,\"width\":1.0,\"height\":0.5625"
+      },
+      {
+        "url": "https://v1.api.service.cmp.usercentrics.eu/latest/core/m8tWxVJyN",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 247,
+        "snippet": "{\"id\":\"m8tWxVJyN\",\"version\":\"77.43.287\",\"languages\":[\"de\"],\"crossDomainConsentSharingEnabled\":true,\"enableBotDetection\":true,\"tcf\":{\"vendorsListVersion\":190,\"policyVersion\":5,\"region\":\"EU\"},\"cmp\":{\"version\":\"4.38.0\",\"type\":\"tcf\"},\"testDomains\":[]}"
+      },
+      {
+        "url": "https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/de/TCF/m8tWxVJyN/77.43.287/77.43.287?isOutsideRegion=true&activeTcfVendorsListVersion=190&previousTcfVendorsListVersion=190&previousTcfPolicyVersion=5",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 83798,
+        "snippet": "{\"ui\":{\"closedView\":\"none\",\"theme\":\"uc\",\"language\":\"de\",\"reshowAfterDays\":396.5,\"dpsDisplayFormat\":\"ALL\",\"poweredByLogo\":\"UC\",\"lifecycleStatus\":\"active\",\"gpcSignalHonoured\":false},\"languages\":{\"languages\":{\"de\":{\"name\":\"Deutsch\"}}},\"core\":{\"dataLayers\":[\"dataLayer\"],\"customEvents\":[\"onConsent\"],\"analyticsEnabled\":true,\"tagLoggerEnabled\":true,\"googleConsentModeEnabled\":true,\"advertiserConsentModeEnabled\":true},\"setting\":{\"id\":\"m8tWxVJyN\",\"version\":\"77.43.287\",\"type\":\"TCF\"},\"ageVerification\":{\"enabled\":false,\"ageThreshold\":18,\"verificationMethod\":\"yesno\",\"backgroundColor\":\"\",\"backgroundOpacity\":"
+      },
+      {
+        "url": "https://api.usercentrics.eu/gvl/v3/de.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 48020,
+        "snippet": "{\"vendorListVersion\":190,\"lastUpdated\":\"2026-12-17T16:00:24Z\",\"purposes\":{\"1\":{\"id\":1,\"name\":\"Speichern von oder Zugriff auf Informationen auf einem Endgerät\",\"description\":\"Cookies, Endgeräte- oder ähnliche Online-Kennungen (z. B. login-basierte Kennungen, zufällig generierte Kennungen, netzwerkbasierte Kennungen) können zusammen mit anderen Informationen (z. B. Browsertyp und Browserinformationen, Sprache, Bildschirmgröße, unterstützte Technologien usw.) auf Ihrem Endgerät gespeichert oder von dort ausgelesen werden, um es jedes Mal wiederzuerkennen, wenn es eine App oder einer Webseite aufr"
+      },
+      {
+        "url": "https://mppx.marktguru.de/engage/?verbose=1&ip=1&_=1797776273260",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 25,
+        "snippet": "{\"error\":null,\"status\":1}"
+      },
+      {
+        "url": "https://mppx.marktguru.de/track/?verbose=1&ip=1&_=1797776273259",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 25,
+        "snippet": "{\"error\":null,\"status\":1}"
+      },
+      {
+        "url": "https://mppx.marktguru.de/engage/?verbose=1&ip=1&_=1797776273618",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 25,
+        "snippet": "{\"error\":null,\"status\":1}"
+      }
+    ]
+  },
+  "marktguru_edeka": {
+    "url": "https://www.marktguru.de/rl/edeka/muenchen",
+    "status": 200,
+    "final_url": "https://www.marktguru.de/rl/edeka/muenchen",
+    "title": "Alle EDEKA Angebote in München ᐅ Dezember 2026",
+    "euro_lines": [],
+    "mentions": {
+      "milbona": 0,
+      "rewe": 0,
+      "edeka": 12,
+      "pasing": 0,
+      "münchen": 15,
+      "81245": 0,
+      "81241": 0
+    },
+    "json": [
+      {
+        "url": "https://www.marktguru.de/api/maintenance-mode",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 2,
+        "snippet": "{}"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/configurations/web",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 1293,
+        "snippet": "{\"mediaHostAddress\":\"cdn.marktguru.de\",\"apiVersion\":1,\"apiMinorVersion\":103,\"currency\":\"EUR\",\"defaultLanguage\":\"de\",\"supportedLanguages\":[\"de\",\"en\",\"ru\"],\"defaultTimeZone\":\"Central European Standard Time\",\"defaultPagingLimit\":32,\"maximumPagingLimit\":512,\"pushNotificationQuestionTimespanDays\":2,\"pushNotificationQuestionTimespanSeconds\":60,\"ratingQuestionTimespanSeconds\":420,\"maximumFavouriteItems\":200,\"maximumReminderListItems\":250,\"maximumSearchSubscriptionItems\":200,\"detailedUserTracking\":100,\"publicTracking\":false,\"noBrandName\":\"thisisnobrand123\",\"topLeafletsOnHomeScreen\":24,\"topStackedLeafl"
+      },
+      {
+        "url": "https://api.marktguru.de/api/v1/advertisementcollections?as=mobiledetailed&limit=20&type=teaser&zipCode=80331",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 18498,
+        "snippet": "{\"totalResults\":17,\"skippedResults\":0,\"results\":[{\"id\":8562,\"name\":\"LottoBayern-Los-Adventskalender-Online 2026\",\"title\":null,\"description\":\"paid\",\"type\":\"teaser\",\"command\":{\"linkType\":\"internal\",\"url\":\"https://ad3.adfarm1.adition.com/redi?sid=4348487&kid=9174476&bid=27071331&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_39}\",\"type\":\"link\"},\"validFrom\":\"2026-11-30T23:00:00Z\",\"validTo\":\"2026-12-24T22:59:59Z\",\"advertisers\":[{\"id\":142940,\"name\":\"Lotto Bayern\",\"industryId\":1028}],\"images\":{\"count\":2,\"isCdnSuccessfullyPurged\":null,\"metadata\":[{\"aspectRatio\":1.7777777777777777,\"width\":1.0,\"height\":0.5625"
+      },
+      {
+        "url": "https://v1.api.service.cmp.usercentrics.eu/latest/core/m8tWxVJyN",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 247,
+        "snippet": "{\"id\":\"m8tWxVJyN\",\"version\":\"77.43.287\",\"languages\":[\"de\"],\"crossDomainConsentSharingEnabled\":true,\"enableBotDetection\":true,\"tcf\":{\"vendorsListVersion\":190,\"policyVersion\":5,\"region\":\"EU\"},\"cmp\":{\"version\":\"4.38.0\",\"type\":\"tcf\"},\"testDomains\":[]}"
+      },
+      {
+        "url": "https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/de/TCF/m8tWxVJyN/77.43.287/77.43.287?isOutsideRegion=true&activeTcfVendorsListVersion=190&previousTcfVendorsListVersion=190&previousTcfPolicyVersion=5",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 83798,
+        "snippet": "{\"ui\":{\"closedView\":\"none\",\"theme\":\"uc\",\"language\":\"de\",\"reshowAfterDays\":396.5,\"dpsDisplayFormat\":\"ALL\",\"poweredByLogo\":\"UC\",\"lifecycleStatus\":\"active\",\"gpcSignalHonoured\":false},\"languages\":{\"languages\":{\"de\":{\"name\":\"Deutsch\"}}},\"core\":{\"dataLayers\":[\"dataLayer\"],\"customEvents\":[\"onConsent\"],\"analyticsEnabled\":true,\"tagLoggerEnabled\":true,\"googleConsentModeEnabled\":true,\"advertiserConsentModeEnabled\":true},\"setting\":{\"id\":\"m8tWxVJyN\",\"version\":\"77.43.287\",\"type\":\"TCF\"},\"ageVerification\":{\"enabled\":false,\"ageThreshold\":18,\"verificationMethod\":\"yesno\",\"backgroundColor\":\"\",\"backgroundOpacity\":"
+      },
+      {
+        "url": "https://api.usercentrics.eu/gvl/v3/de.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 48020,
+        "snippet": "{\"vendorListVersion\":190,\"lastUpdated\":\"2026-12-17T16:00:24Z\",\"purposes\":{\"1\":{\"id\":1,\"name\":\"Speichern von oder Zugriff auf Informationen auf einem Endgerät\",\"description\":\"Cookies, Endgeräte- oder ähnliche Online-Kennungen (z. B. login-basierte Kennungen, zufällig generierte Kennungen, netzwerkbasierte Kennungen) können zusammen mit anderen Informationen (z. B. Browsertyp und Browserinformationen, Sprache, Bildschirmgröße, unterstützte Technologien usw.) auf Ihrem Endgerät gespeichert oder von dort ausgelesen werden, um es jedes Mal wiederzuerkennen, wenn es eine App oder einer Webseite aufr"
+      },
+      {
+        "url": "https://mppx.marktguru.de/engage/?verbose=1&ip=1&_=1797776283710",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 25,
+        "snippet": "{\"error\":null,\"status\":1}"
+      },
+      {
+        "url": "https://mppx.marktguru.de/track/?verbose=1&ip=1&_=1797776283709",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 25,
+        "snippet": "{\"error\":null,\"status\":1}"
+      },
+      {
+        "url": "https://mppx.marktguru.de/engage/?verbose=1&ip=1&_=1797776284071",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 25,
+        "snippet": "{\"error\":null,\"status\":1}"
+      }
+    ]
+  },
+  "aldi_sued_stores": {
+    "url": "https://www.aldi-sued.de/de/filialen.html",
+    "status": 200,
+    "final_url": "https://www.aldi-sued.de/filialen",
+    "title": "ALDI SÜD Standorte in Deutschland",
+    "euro_lines": [],
+    "mentions": {
+      "milbona": 0,
+      "rewe": 0,
+      "edeka": 0,
+      "pasing": 0,
+      "münchen": 26,
+      "81245": 0,
+      "81241": 0
+    },
+    "json": [
+      {
+        "url": "https://cdn.cookielaw.org/consent/b57eecfb-50f5-40c5-8098-0a64c322fadd/b57eecfb-50f5-40c5-8098-0a64c322fadd.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 4629,
+        "snippet": "{\"CookieSPAEnabled\":false,\"CookieSameSiteNoneEnabled\":true,\"CookieV2CSPEnabled\":false,\"MultiVariantTestingEnabled\":false,\"UseV2\":true,\"MobileSDK\":false,\"SkipGeolocation\":false,\"ScriptType\":\"PRODUCTION\",\"Version\":\"202504.1.0\",\"OptanonDataJSON\":\"b57eecfb-50f5-40c5-8098-0a64c322fadd\",\"GeolocationUrl\":\"https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location\",\"BulkDomainCheckUrl\":\"https://cookies-data.onetrust.io/bannersdk/v1/domaingroupcheck\",\"RuleSet\":[{\"Id\":\"019c8ab6-cd2d-7fe8-a5a6-dcb9b99472da\",\"Name\":\"Global\",\"Countries\":[\"pr\",\"ps\",\"pw\",\"py\",\"qa\",\"ad\",\"ae\",\"af\",\"ag\",\"ai\",\"al\",\"am\",\"a"
+      },
+      {
+        "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 65,
+        "snippet": "{\"country\":\"US\",\"state\":\"IA\",\"stateName\":\"Iowa\",\"continent\":\"NA\"}"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/consent/b57eecfb-50f5-40c5-8098-0a64c322fadd/019c8ab6-cd2d-7fe8-a5a6-dcb9b99472da/de.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 231315,
+        "snippet": "{\"DomainData\":{\"pclifeSpanYr\":\"Jahr\",\"pclifeSpanYrs\":\"Jahre\",\"pclifeSpanSecs\":\"Einige Sekunden\",\"pclifeSpanWk\":\"Woche\",\"pclifeSpanWks\":\"Wochen\",\"pccontinueWithoutAcceptText\":\"Fortfahren ohne Akzeptieren\",\"pccloseButtonType\":\"Icon\",\"MainText\":\"Cookie- und Datenschutzeinstellungen\",\"MainInfoText\":\"<p>Um unsere <a href=\\\"https://www.aldi-sued.de/unternehmen/cookie-consent\\\" target=\\\"_blank\\\">Webseiten</a> zu optimieren und das Surf-Erlebnis für dich so angenehm und persönlich wie möglich zu gestalten, setzen wir Technologien ein, die dein Surfverhalten erfassen und analysieren, um daraus Erkenntn"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/scripttemplates/202504.1.0/assets/v2/otPcCenter.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 64946,
+        "snippet": "\n        {\n            \"name\": \"otPcCenter\",\n            \"html\": \"PGRpdiBpZD0ib25ldHJ1c3QtcGMtc2RrIiBjbGFzcz0ib3RQY0NlbnRlciBvdC1oaWRlIG90LWZhZGUtaW4iPjxkaXYgcm9sZT0iZGlhbG9nIiBhcmlhLW1vZGFsPSJ0cnVlIj48IS0tIENsb3NlIEJ1dHRvbiAtLT48ZGl2IGNsYXNzPSJvdC1wYy1oZWFkZXIiPjwhLS0gTG9nbyBUYWcgLS0+PGRpdiBjbGFzcz0ib3QtcGMtbG9nbyIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDb21wYW55IExvZ28iPjwvZGl2PjxidXR0b24gaWQ9ImNsb3NlLXBjLWJ0bi1oYW5kbGVyIiBjbGFzcz0ib3QtY2xvc2UtaWNvbiIgYXJpYS1sYWJlbD0iQ2xvc2UiPjwvYnV0dG9uPjwvZGl2PjwhLS0gQ2xvc2UgQnV0dG9uIC0tPjxkaXYgaWQ9Im90LXBjLWNvbnRlbnQiIGNsYXNzPSJvdC1wYy1zY3JvbGxiYXIiPjxoMiBpZD0ib3"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/scripttemplates/202504.1.0/assets/otCenterRounded.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 10340,
+        "snippet": "\n            {\n                \"name\": \"otCenterRounded\",\n                \"html\": \"PGRpdiBpZD0ib25ldHJ1c3QtYmFubmVyLXNkayIgY2xhc3M9Im90Q2VudGVyUm91bmRlZCI+PGRpdiBjbGFzcz0ib3Qtc2RrLWNvbnRhaW5lciIgcm9sZT0iZGlhbG9nIj48ZGl2IGNsYXNzPSJvdC1zZGstcm93Ij48ZGl2IGlkPSJvbmV0cnVzdC1ncm91cC1jb250YWluZXIiIGNsYXNzPSJvdC1zZGstdHdlbHZlIG90LXNkay1jb2x1bW5zIj48ZGl2IGlkPSJvbmV0cnVzdC1wb2xpY3kiPjxkaXYgY2xhc3M9ImJhbm5lci1oZWFkZXIiPjxkaXYgY2xhc3M9ImJhbm5lcl9sb2dvIj48L2Rpdj48L2Rpdj48aDIgaWQ9Im9uZXRydXN0LXBvbGljeS10aXRsZSI+VGl0bGU8L2gyPjxkaXYgaWQ9Im9uZXRydXN0LXBvbGljeS10ZXh0Ij50ZXh0PGEgaHJlZj0iIyI+cG9saWN5PC9hPjwvZGl2P"
+      },
+      {
+        "url": "https://www.aldi-sued.de/_i18n/e2e1039c/de/messages.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 9,
+        "snippet": "{\"de\":{}}"
+      },
+      {
+        "url": "https://asl.api.aldi-sued.de/commerce/v2/product-category-tree?serviceType=walk-in&servicePoint=B384",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 39245,
+        "snippet": "{\"data\":[{\"key\":\"1588161426582123\",\"order\":77,\"thumbnail\":null,\"name\":\"Wochenangebote\",\"urlSlugText\":\"wochenangebote\",\"urlSlugTextAlternatives\":{\"de-DE\":\"wochenangebote\"},\"children\":[{\"key\":\"1588161427299187\",\"order\":null,\"thumbnail\":null,\"name\":\"Frischeprodukte im Angebot\",\"urlSlugText\":\"wochenangebote\\/frischeprodukte-im-angebot\",\"urlSlugTextAlternatives\":{\"de-DE\":\"wochenangebote\\/frischeprodukte-im-angebot\"},\"children\":[]},{\"key\":\"1588161427299188\",\"order\":null,\"thumbnail\":null,\"name\":\"Eigenmarken im Angebot\",\"urlSlugText\":\"wochenangebote\\/eigenmarken-im-angebot\",\"urlSlugTextAlternatives\":{"
+      },
+      {
+        "url": "https://uberall.com/api/storefinders/gqNws2nRfBBlQJS9UrA8zV9txngvET/settings/?v=20260101",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 19522,
+        "snippet": "{\"status\":\"SUCCESS\",\"response\":{\"messages\":{\"nav.title\":\"Filialfinder\",\"nav.companyName\":\"uberall\",\"distance.from.user.position\":\"von Ihrem jetzigen Standort\",\"infowindow.getDirections\":\"Route\",\"infowindow.call\":\"Anrufen\",\"infowindow.showLocationPage\":\"Detailseite\",\"infowindow.showAll\":\"Alles anzeigen\",\"infowindow.hideAll\":\"Alles verstecken\",\"infowindow.closed\":\"geschlossen\",\"infowindow.specialOpeningHours\":\"Sonderöffnungszeiten\",\"autocomplete.searchButton\":\"Suche\",\"autocomplete.placeholder\":\"Adresse suchen\",\"list.emptyMessage\":\"Keine Ergebnisse\",\"list.loadMoreLocations\":\"Mehr Standorte laden\""
+      },
+      {
+        "url": "https://uberall.com/api/storefinders/gqNws2nRfBBlQJS9UrA8zV9txngvET/settings/?v=20260101",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 19522,
+        "snippet": "{\"status\":\"SUCCESS\",\"response\":{\"messages\":{\"nav.title\":\"Filialfinder\",\"nav.companyName\":\"uberall\",\"distance.from.user.position\":\"von Ihrem jetzigen Standort\",\"infowindow.getDirections\":\"Route\",\"infowindow.call\":\"Anrufen\",\"infowindow.showLocationPage\":\"Detailseite\",\"infowindow.showAll\":\"Alles anzeigen\",\"infowindow.hideAll\":\"Alles verstecken\",\"infowindow.closed\":\"geschlossen\",\"infowindow.specialOpeningHours\":\"Sonderöffnungszeiten\",\"autocomplete.searchButton\":\"Suche\",\"autocomplete.placeholder\":\"Adresse suchen\",\"list.emptyMessage\":\"Keine Ergebnisse\",\"list.loadMoreLocations\":\"Mehr Standorte laden\""
+      },
+      {
+        "url": "https://publish.prod.emea.cms.aldi.cx/content/aldi/emea/de-aldisued/web/main/de/feedback.content.v1.api/content.json",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 1749,
+        "snippet": "{\"_links\":{\"self\":{\"href\":\"https://publish.prod.emea.cms.aldi.cx/content/aldi/emea/de-aldisued/web/main/de/feedback.content.v1.api/content.json\"}},\"data\":{\"content\":[{\":items\":{\"root\":{\":items\":{\"breadcrumb\":{\":isValid\":true,\":type\":\"aldi/structure/components/navigation/breadcrumb\",\"breadcrumbLinkItems\":[{\"link\":{\":reference-type\":\"link\",\"localPath\":\"\",\"path\":\"/content/aldi/emea/de-aldisued/web/main/de\",\"type\":\"internal\",\"url\":\"https://publish.prod.emea.cms.aldi.cx/content/aldi/emea/de-aldisued/web/main/de.content.v1.api/content.json\"},\"linkTitle\":\"Startseite\"},{\"link\":{\":reference-type\":\"link"
+      },
+      {
+        "url": "https://uberall.com/api/storefinders/gqNws2nRfBBlQJS9UrA8zV9txngvET/locations/all?v=20260101&language=de&fieldMask=id&fieldMask=identifier&fieldMask=googlePlaceId&fieldMask=lat&fieldMask=lng&fieldMask=name&fieldMask=country&fieldMask=city&fieldMask=province&fieldMask=streetAndNumber&fieldMask=zip&fi",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 792903,
+        "snippet": "{\"status\":\"SUCCESS\",\"response\":{\"locations\":[{\"id\":5758344,\"identifier\":\"B918\",\"googlePlaceId\":\"ChIJDYxIBsPtvEcR-gGG_pq-08o\",\"lat\":50.597292,\"lng\":8.959216,\"name\":\"ALDI SÜD Londorfer Straße 47\",\"country\":\"DE\",\"city\":\"Grünberg\",\"province\":\"Hessen\",\"streetAndNumber\":\"Londorfer Straße 47\",\"zip\":\"35305\",\"businessId\":2333943,\"addressExtra\":null,\"customFields\":[{\"name\":\"URL_slug\",\"value\":\"l/gruenberg/londorfer-strasse-47/b918\"}]},{\"id\":5758345,\"identifier\":\"B955\",\"googlePlaceId\":\"ChIJMxfBf-hYvEcRmF1SeEViUWQ\",\"lat\":50.58311,\"lng\":8.66701,\"name\":\"ALDI SÜD Bahnhofstraße 66\",\"country\":\"DE\",\"city\":\"Gieße"
+      },
+      {
+        "url": "https://uberall.com/api/storefinders/gqNws2nRfBBlQJS9UrA8zV9txngvET//event?v=20260101&language=de&eventType=SITEMAP",
+        "status": 200,
+        "price_field_hits": 0,
+        "bytes": 71,
+        "snippet": "{\"status\":\"SUCCESS\",\"message\":\"The event has been saved\",\"response\":{}}"
+      }
+    ]
+  }
+}
