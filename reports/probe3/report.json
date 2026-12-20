@@ -1,0 +1,152 @@
+{
+  "location": {
+    "nominatim_status": 200,
+    "geocoded": "11, Hofheimerstraße, Neupasing, Obermenzing, Pasing-Obermenzing, München, Bayern, 81245, Deutschland",
+    "lat": 48.1528122,
+    "lon": 11.4740103,
+    "postcode": "81245",
+    "overpass_tries": [
+      {
+        "url": "https://overpass-api.de/api/interpreter",
+        "status": 502
+      },
+      {
+        "url": "https://overpass.kumi.systems/api/interpreter",
+        "status": null
+      },
+      {
+        "url": "https://overpass.private.coffee/api/interpreter",
+        "status": null
+      }
+    ]
+  },
+  "marktguru_plz": "81245",
+  "marktguru": {
+    "milch": {
+      "status": 401,
+      "body": "\"Invalid or missing api key\""
+    },
+    "butter": {
+      "status": 401,
+      "body": "\"Invalid or missing api key\""
+    }
+  },
+  "open_prices": {
+    "status": 200,
+    "total_locations": 8268,
+    "cities_seen": [
+      "",
+      "Arcueil",
+      "Aubervilliers",
+      "Bagneux",
+      "Belley",
+      "Bergen",
+      "Bresson",
+      "Canteleu",
+      "Clichy",
+      "Dahme/Mark"
+    ],
+    "top": [
+      {
+        "name": "Centre Commercial E.Leclerc",
+        "city": "Clichy",
+        "price_count": 21234
+      },
+      {
+        "name": "Safeway",
+        "city": "Mountain View",
+        "price_count": 14249
+      },
+      {
+        "name": "Centre Commercial E.Leclerc",
+        "city": "Gennevilliers",
+        "price_count": 8854
+      },
+      {
+        "name": "Auchan Supermarché",
+        "city": "Grenoble",
+        "price_count": 8680
+      },
+      {
+        "name": "Extra Danmarksplass",
+        "city": "Bergen",
+        "price_count": 7145
+      },
+      {
+        "name": "E.Leclerc",
+        "city": "Canteleu",
+        "price_count": 6146
+      },
+      {
+        "name": "Kiwi Bøhmergaten",
+        "city": "Bergen",
+        "price_count": 5739
+      },
+      {
+        "name": "Auchan",
+        "city": "Belley",
+        "price_count": 5175
+      },
+      {
+        "name": "Carrefour Market",
+        "city": "Paris",
+        "price_count": 4131
+      },
+      {
+        "name": "L'Éléfàn",
+        "city": "Grenoble",
+        "price_count": 4083
+      },
+      {
+        "name": "Nob Hill Foods",
+        "city": "Mountain View",
+        "price_count": 4051
+      },
+      {
+        "name": "E. Leclerc",
+        "city": "Vandœuvre-lès-Nancy",
+        "price_count": 3889
+      },
+      {
+        "name": "Intermarché",
+        "city": "Grenoble",
+        "price_count": 3852
+      },
+      {
+        "name": "Whole Foods Market",
+        "city": "Sunnyvale",
+        "price_count": 3795
+      },
+      {
+        "name": "Safeway",
+        "city": "Mountain View",
+        "price_count": 3791
+      },
+      {
+        "name": "E. Leclerc",
+        "city": "Nancy",
+        "price_count": 3706
+      },
+      {
+        "name": "Bayern",
+        "city": null,
+        "price_count": 3671
+      },
+      {
+        "name": "Willys Landskrona Infarten",
+        "city": "Landskrona",
+        "price_count": 3608
+      },
+      {
+        "name": "Centre Commercial E.Leclerc",
+        "city": "Montélimar",
+        "price_count": 3573
+      },
+      {
+        "name": "Graoucoop",
+        "city": "Metz",
+        "price_count": 3525
+      }
+    ]
+  }
+}
